@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "twinsvm"]
 	path = twinsvm
-	url = https://github.com/cran/twinsvm
+	url = https://github.com/shamika-tissera/twinsvm
